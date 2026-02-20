@@ -1,0 +1,6 @@
+# boto3 is pre-installed in the AWS Lambda Python runtime.
+# No additional packages are required for this Lambda function.
+# All other dependencies (csv, email, io, logging, os, datetime) are Python stdlib.
+#
+# For local development and testing only:
+# boto3>=1.34.0
